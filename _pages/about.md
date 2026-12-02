@@ -16,12 +16,9 @@ Feel free to check out my Publications to read my latest work, or visit my [Phot
 
 ## News <a id="news"></a>
 
-- Dec 2026: Our paper “PhyloSDF: Phylogenetically-regularized neural generation of 3D skull morphology via residual flow matching” has been accepted for publication in [Pattern Recognition](https://www.sciencedirect.com/journal/pattern-recognition)!
-- Oct 2026: Our paper “Robust Parametric Estimation of Avian Cranial Morphology” has been provisionally accepted for publication in [PLOS Computational Biology](https://journals.plos.org/ploscompbiol/)!
-- Oct 2026: Our paper “What Makes Diffusion-Based Weather Downscaling Work? A Controlled Comparison of CorrDiff- and Patch-DM-Style Models” has been accepted for an oral presentation at the [NeurIPS 2026 Workshop on Tackling Climate Change with Machine Learning (TCCML)](https://neurips.cc/Conferences/2026)!
-- May 2026: I was honored to be featured in the CUHK Department of Mathematics Newsletter (Issue 22), where I shared my undergraduate research journey and advice for junior students. [Read the interview here](https://www.math.cuhk.edu.hk/sites/default/files/about-us/newsletter/newsletter2526.pdf).
-- Apr 2026: Our paper "Are Vocaloid Songs Getting Denser? A Longitudinal Audio Analysis of 1,900 Hatsune Miku Songs (2007–2025)" has been accepted for a poster presentation at 146th Information Processing Society of Japan Special Interest Group on Music and Computer Information [(IPSJ SIGMUS)](https://sigmus.jp/)!
-- Mar 2026: Our paper “Efficient Score Pre-computation for Diffusion Models via Cross-Matrix Krylov Projection” has been accepted to International Conference on Pattern Recognition [(ICPR 2026)](https://icpr2026.org/)!
+- Dec 2026: PhyloSDF was accepted for publication in [Pattern Recognition](https://www.sciencedirect.com/journal/pattern-recognition).
+- Nov 2026: Our avian skull morphology paper was published in [PLOS Computational Biology](https://doi.org/10.1371/journal.pcbi.1014941).
+- Oct 2026: Our weather downscaling paper was accepted for an oral presentation at the [NeurIPS climate workshop](https://neurips.cc/virtual/2026/loc/sydney/174474).
 
 ## Publications & Preprints <a id="publications"></a>
 <div class="pub-item">
