@@ -12,7 +12,7 @@ site_theme               : "default" # Currently available options are "default"
 title                    : "Homepage"
 title_separator          : "-"
 name                     : &name "Kai-kwan Lau"
-description              : &description "Undergraduate student in CUHK"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "MPhil student in Mathematics at CUHK"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : "https://kaikwanlau.github.io" # <--- FIXED: Now points to YOUR site
 baseurl                  : ""      # <--- FIXED: Matches your repo folder
 repository               : "kaikwanlau/kaikwanlau.github.io" #
@@ -25,7 +25,7 @@ author:
   avatar           : "japan.jpg"
   name             : "Kai-kwan Lau"
   pronouns         : "he/him"  
-  bio              : "Undergraduate student in CUHK"
+  bio              : "MPhil student in Mathematics at CUHK"
   location         : "Hong Kong"
   employer         : "The Chinese University of Hong Kong"
   uri              : # URL

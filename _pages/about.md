@@ -8,7 +8,7 @@ redirect_from:
 ---
 ## About Me <a id="me"></a>
 
-Hi, I am Kai-kwan Lau. I am an upcoming M.Phil student at the Chinese University of Hong Kong, supervised by [Prof. Gary Choi](https://www.math.cuhk.edu.hk/~ptchoi/index.html).
+Hi, I am Kai-kwan Lau. I am an MPhil student in Mathematics at The Chinese University of Hong Kong, supervised by [Prof. Gary Choi](https://www.math.cuhk.edu.hk/~ptchoi/index.html).
 
 My academic research focuses on generative AI and quantitative analysis. Outside of my academic research, I believe in bringing the same level of focus and dedication to my personal interests. I have a strong passion for competitive gaming and have previously reached the Challenger tier in League of Legends. I also love exploring new cultures and experiences. I recently completed a music conference in Japan and enjoy attending events like Magical Mirai. 
 
@@ -160,7 +160,7 @@ Feel free to check out my Publications to read my latest work, or visit my [Phot
 
 ## Education <a id="education"></a>
 
-- 2026.08 – 2028.07: M.Phil in Mathematics, The Chinese University of Hong Kong
+- 2026.08 – Present: MPhil in Mathematics, The Chinese University of Hong Kong (expected completion in July 2028)
 - 2022.08 – 2026.07: B.Sc. in Mathematics, The Chinese University of Hong Kong
 - 2021.08 – 2021.12: Science (Group A) with Extended Major in Artificial Intelligence, The Hong Kong University of Science and Technology
 
