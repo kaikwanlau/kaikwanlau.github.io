@@ -39,7 +39,7 @@ Feel free to check out my Publications to read my latest work, or visit my [Phot
       <em>Proceedings of the Tackling Climate Change with Machine Learning Workshop at NeurIPS 2026, with consideration for the Best ML Innovation Award by the chair.</em>
     </p>
     <p>
-      [ <a href="https://neurips.cc/virtual/2026/loc/sydney/174474">PDF</a> ]
+      [ <a href="https://www.climatechange.ai/papers/neurips2026/3">PDF</a> ]
     </p>
   </div>
 
