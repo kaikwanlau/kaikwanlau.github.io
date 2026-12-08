@@ -62,7 +62,7 @@ Feel free to check out my Publications to read my latest work, or visit my [Phot
       <em>Pattern Recognition</em>, article 115484, 2026 (journal pre-proof).
     </p>
     <p>
-      [ <a href="https://doi.org/10.1016/j.patcog.2026.115484">Publisher page</a> ] [ <a href="https://arxiv.org/pdf/2604.25371">arXiv preprint (PDF)</a> ]
+      [ <a href="https://doi.org/10.1016/j.patcog.2026.115484">PDF</a> ]
     </p>
   </div>
 
