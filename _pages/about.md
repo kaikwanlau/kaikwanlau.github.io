@@ -59,7 +59,7 @@ Feel free to check out my Publications to read my latest work, or visit my [Phot
       <em><strong>Kaikwan Lau</strong> and Gary P. T. Choi</em>
     </p>
     <p>
-      <em>Pattern Recognition</em>, article 115484, 2026 (journal pre-proof).
+      <em>Pattern Recognition</em>, vol. 186, article 115484, 2027.
     </p>
     <p>
       [ <a href="https://doi.org/10.1016/j.patcog.2026.115484">PDF</a> ]
