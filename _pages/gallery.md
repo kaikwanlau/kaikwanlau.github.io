@@ -81,6 +81,11 @@ author_profile: true
 
 ## Research & International Experience
 <div class="image-grid">
+  <div class="grid-item" id="neurips-2026">
+    <img src="/images/neurips-2026-weather-downscaling.webp" alt="Kai-kwan Lau beside his weather downscaling poster at NeurIPS 2026" width="900" height="900" loading="lazy">
+    <div class="grid-caption">Weather Downscaling Poster at NeurIPS 2026 in Sydney, Australia</div>
+  </div>
+  
   <div class="grid-item">
     <img src="/images/ICPR_poster_presentation.jpg" alt="ICPR2026 Presentation" style="object-position: top center;">
     <div class="grid-caption">Poster Presentation at ICPR2026 in Lyon, France</div>
