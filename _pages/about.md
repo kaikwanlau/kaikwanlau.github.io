@@ -143,7 +143,7 @@ Feel free to check out my Publications to read my latest work, or visit my [Phot
 ## Presentations & Conferences <a id="Talks"></a>
 
 - *NeurIPS 2026 Workshop on Tackling Climate Change with Machine Learning*, Sydney, Australia
-  - Poster Presentation: *What Makes Diffusion-Based Weather Downscaling Work? A Controlled Comparison of CorrDiff- and Patch-DM-Style Models* [[ Photo ](/gallery/#neurips-2026)]
+  - Poster Presentation: *What Makes Diffusion-Based Weather Downscaling Work? A Controlled Comparison of CorrDiff- and Patch-DM-Style Models*
 - *CUHK OAL Exchange Sharing*, Hong Kong
   - Invited Talk: *When Should a Maths Major Go Abroad?* [[ Slides ](/files/Waterloo_Exchange_Sharing_LAU_Kai_Kwan_FINAL.pdf)]
 - *Analysis and Scientific Computation with Applications 2026*, Kalamata, Greece. (Presented by A. S. Na.)
